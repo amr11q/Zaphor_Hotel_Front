@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Stay | Zyphor Hotel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="shared/global.css">
+    <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="home.html" class="logo">ZYPHOR</a>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="rooms.html">Rooms</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="booking.html" class="btn btn-primary active">Book Now</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="booking-hero">
+        <div class="container">
+            <h1>Reservation</h1>
+            <p>Secure your luxury experience at Zyphor Hotel.</p>
+        </div>
+    </section>
+
+    <section class="booking-section container">
+        <div class="booking-container">
+            <div class="booking-steps">
+                <div class="step active" data-step="1">1. Details</div>
+                <div class="step" data-step="2">2. Confirmation</div>
+            </div>
+
+            <form id="booking-form" class="booking-form">
+                <div class="form-section">
+                    <h3>Personal Information</h3>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Stay Details</h3>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label>Check-in Date</label>
+                            <input type="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Check-out Date</label>
+                            <input type="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Room Type</label>
+                            <select required>
+                                <option value="">Select a room</option>
+                                <option value="presidential">Presidential Suite - $850</option>
+                                <option value="penthouse">Royal Penthouse - $1,200</option>
+                                <option value="executive">Executive Suite - $450</option>
+                                <option value="deluxe">Deluxe Room - $250</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Guests</label>
+                            <input type="number" min="1" max="5" value="1">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="booking-summary">
+                    <div class="summary-item">
+                        <span>Total Amount:</span>
+                        <span class="total-price">$0.00</span>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Confirm Booking</button>
+                </div>
+            </form>
+
+            <div id="booking-success" class="booking-success">
+                <div class="success-icon">✓</div>
+                <h2>Booking Confirmed!</h2>
+                <p>Your reservation has been successfully placed. A confirmation email has been sent to you.</p>
+                <div class="booking-details-box">
+                    <p><strong>Reservation ID:</strong> #ZYP-88291</p>
+                    <p><strong>Hotel:</strong> Zyphor Hotel, Grand City</p>
+                </div>
+                <a href="home.html" class="btn btn-outline">Return Home</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h3 class="logo">ZYPHOR</h3>
+                    <p>Redefining luxury hospitality since 2010. Experience the finest stay in the city.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="complaints.html">Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p>123 Luxury Ave, Grand City</p>
+                    <p>Phone: +1 (555) 123-4567</p>
+                    <p>Email: stay@zyphor.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Zyphor Hotel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="shared/global.js"></script>
+    <script src="booking.js"></script>
+</body>
+</html>
